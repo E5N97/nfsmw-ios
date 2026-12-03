@@ -14,7 +14,7 @@ trademarks of Electronic Arts Inc.
 ## iPhone and iPad (this fork)
 
 This fork of [elforeign/nfs-most-wanted-mac](https://github.com/elforeign/nfs-most-wanted-mac) adds an iOS port.
-The test build (`NFSMWIOS-NGF.ipa`, from [Releases](https://github.com/EhsanWaheed/nfsmw-ios/releases)) contains
+The test build (`NFSMWIOS-NGF.ipa`, from [Releases](https://github.com/E5N97/nfsmw-ios/releases)) contains
 **no game files**. You add your own copy of the game the first time you open it.
 
 ### What you need
