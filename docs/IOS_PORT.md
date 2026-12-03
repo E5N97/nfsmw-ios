@@ -74,7 +74,7 @@ version is refused at import. The folder to import (as a folder or a ZIP) is the
 Not needed (left out like the bundled copy, `game.toml` [bundle]): `*.dll`, `*_inst.exe`, `*.txt`, `server.cfg`,
 `Uninstall`, `Support`, `scripts`, `SAVE`. About 2.8 GB in all.
 
-### Publishing (GitHub: EhsanWaheed/nfsmw-ios, public)
+### Publishing (GitHub: E5N97/nfsmw-ios, public)
 
 The repository holds source only: `build/` (the translation of `speed.exe`, IPAs), `analysis/` (decompiled
 pseudocode), `original/` (the owner's game) and `*.ipa` are ignored. The only app package ever shared is
